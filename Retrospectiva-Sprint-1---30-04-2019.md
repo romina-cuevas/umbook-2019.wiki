@@ -14,4 +14,4 @@
 ¿Qué aprendimos?
 - Se debe plantear bien la arquitectura antes de empezar
 - Organizarse en el equipo mejora la velocidad y la eficiencia
-- 
+- Los conocimientos y habilidades que más resaltan de cada uno de los integrantes del equipo
